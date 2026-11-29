@@ -12,7 +12,7 @@ Desarrollo web de principio a fin: frontend, backend, bases de datos y despliegu
 
 - Construyo proyectos reales: una extensión de Chrome con IA local, una web con scrollytelling y 3D, y un calendario para un cliente real.
 - Ahora mismo aprendiendo: **Spring Boot**, **TypeScript avanzado**, **Docker** y bases de seguridad.
-- Cuando no estoy programando, estoy patinando 🛹
+
 
 ## Stack
 
@@ -61,16 +61,6 @@ Desarrollo web de principio a fin: frontend, backend, bases de datos y despliegu
 <a href="https://www.linkedin.com/in/aitor-valido-gonzalez-b5601b415/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
-
-
-
-1) Gráfico de actividad:
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaitorvalido&theme=tokyo-night&bg_color=0d1117&color=00E5FF&line=00E5FF&point=ffffff&hide_border=true"/>
-
-2) Trofeos de GitHub:
-<img src="https://github-profile-trophy.vercel.app/?username=aaitorvalido&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6"/>
-
-
 
 4) Serpiente de contribuciones: necesita antes la GitHub Action
    "Platane/snk" (plantilla en https://github.com/Platane/snk,
