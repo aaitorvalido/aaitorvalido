@@ -62,10 +62,6 @@ Desarrollo web de principio a fin: frontend, backend, bases de datos y despliegu
 
 </div>
 
-4) Serpiente de contribuciones: necesita antes la GitHub Action
-   "Platane/snk" (plantilla en https://github.com/Platane/snk,
-   archivo .github/workflows/snake.yml, rama de salida "output").
-   Con la Action creada y ejecutada una vez, descomenta:
 <div align="center">
   <img src="https://raw.githubusercontent.com/aaitorvalido/aaitorvalido/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
 </div>
