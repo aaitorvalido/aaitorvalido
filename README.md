@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="72%" valign="top">
-      <p>Vengo de una familia de hostelería y trabajé años como cocinero, desde Vichy (Francia) hasta hoteles en Gran Canaria. En Vichy empecé a preguntarme si la cocina era lo mío. Más tarde, una amiga me enseñó un bot de trading que había hecho en <strong>Python</strong>. Ahí descubrí todo lo que podía construir con código y me enganché.</p>
+      <p>Vengo de una familia de hostelería y trabajé años como cocinero, desde Vichy (Francia) hasta hoteles en Gran Canaria. En Vichy empecé a preguntarme si la cocina era lo mío. Más tarde, una amigo me enseñó un bot de trading que había hecho en <strong>Python</strong>. Ahí descubrí todo lo que podía construir con código y me enganché.</p>
       <p>No entré en DAM a la primera. Volví a intentarlo y lo conseguí. Por primera vez, los estudios se me daban bien y disfrutaba de lo que estaba aprendiendo.</p>
       <p>Ahora curso <strong>2.º de Desarrollo de Aplicaciones Multiplataforma</strong> y me centro en <strong>backend con Java y Spring Boot</strong>, con <strong>React y TypeScript</strong> para el frontend. También creo contenido sobre programación para compartir lo que aprendo.</p>
       <p>De la cocina me llevo la disciplina y el saber trabajar bajo presión. Ahora los aplico al desarrollo de software.</p>
