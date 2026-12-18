@@ -12,13 +12,23 @@
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23008996" alt="" width="22" height="22" /> Sobre mí
 
-Soy Aitor, estudiante de **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Canarias. Dejé los fogones para dedicarme a programar, y fue la mejor decisión de mi vida.
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      <p>Vengo de una familia de hostelería y trabajé años como cocinero, desde Vichy (Francia) hasta hoteles en Gran Canaria. En Vichy empecé a preguntarme si la cocina era lo mío. Más tarde, una amiga me enseñó un bot de trading que había hecho en <strong>Python</strong>. Ahí descubrí todo lo que podía construir con código y me enganché.</p>
+      <p>No entré en DAM a la primera. Volví a intentarlo y lo conseguí. Por primera vez, los estudios se me daban bien y disfrutaba de lo que estaba aprendiendo.</p>
+      <p>Ahora curso <strong>2.º de Desarrollo de Aplicaciones Multiplataforma</strong> y me centro en <strong>backend con Java y Spring Boot</strong>, con <strong>React y TypeScript</strong> para el frontend. También creo contenido sobre programación para compartir lo que aprendo.</p>
+      <p>De la cocina me llevo la disciplina y el saber trabajar bajo presión. Ahora los aplico al desarrollo de software.</p>
+    </td>
+    <td width="28%" align="right" valign="top">
+      <img align="right" src="https://github.com/user-attachments/assets/bcd48754-eb92-4356-ab52-dd0c51071f34" alt="Aitor programando" width="198" />
+    </td>
+  </tr>
+</table>
 
-Mi foco es el **backend con Java y Spring Boot**, y uso **React** para el frontend. Me gusta hacer proyectos que resuelvan cosas reales: desde ayudar a un profe a pasar lista hasta montar un catálogo para un familiar.
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23008996" alt="" width="22" height="22" /> Ahora mismo
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/bcd48754-eb92-4356-ab52-dd0c51071f34" alt="saludo" width="360" height="640" />
-</p>
+> **En qué estoy trabajando:** un proyecto con **Spring Boot** para la API y **React Native** para la app. En febrero de 2027 vuelvo a **Inerza** para mis prácticas de segundo.
 
 ## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%23008996" alt="" width="22" height="22" /> Proyectos destacados
 
@@ -43,10 +53,6 @@ Mi foco es el **backend con Java y Spring Boot**, y uso **React** para el fronte
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,prisma,hibernate&amp;theme=dark" alt="Node.js, Express, Python, Prisma e Hibernate" width="185" /> |
 | **Datos** | <img src="https://skillicons.dev/icons?i=supabase,mongodb&amp;theme=dark" alt="Supabase y MongoDB" width="72" /> |
 | **Cloud y herramientas** | <img src="https://skillicons.dev/icons?i=aws,github,vercel,linux&amp;theme=dark" alt="AWS, GitHub, Vercel y Linux" width="147" /> |
-
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23008996" alt="" width="22" height="22" /> Ahora mismo
-
-Me preparo para volver de prácticas a **Inerza en febrero de 2027** y estoy poniendo en marcha un proyecto con **Spring Boot** para la API y **React Native** para la app.
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%23008996" alt="" width="22" height="22" /> Mi actividad en GitHub
 
